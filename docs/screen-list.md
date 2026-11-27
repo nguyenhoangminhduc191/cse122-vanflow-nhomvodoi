@@ -27,3 +27,11 @@
 | Xây dựng dàn ý | `teacher-outline-build.html` | Chưa phân công | Chưa hoàn thành |
 | Giao bài tập | `teacher-assignment.html` | Chưa phân công | Chưa hoàn thành |
 | Chấm bài | `teacher-grading.html` | Chưa phân công | Chưa hoàn thành |
+
+## 4. Admin
+ 
+| Màn hình | File | Người phụ trách | Trạng thái |
+| --- | --- | --- | --- |
+| Bảng điều khiển quản trị | `admin-dashboard.html` | Chưa phân công | Chưa hoàn thành |
+| Quản lý người dùng | `admin-user-management.html` | Chưa phân công | Chưa hoàn thành |
+| Cấu hình hệ thống | `admin-config.html` | Chưa phân công | Chưa hoàn thành |
