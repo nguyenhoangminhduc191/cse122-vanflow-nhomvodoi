@@ -1,2 +1,3 @@
-# cse122-vanflow-nhomvodoi
-Website hỗ trợ học tập môn ngữ văn
+# VănFlow
+
+Website hỗ trợ học tập và ôn luyện môn Ngữ văn.
