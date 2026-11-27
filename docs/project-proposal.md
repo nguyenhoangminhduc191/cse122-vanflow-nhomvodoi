@@ -9,3 +9,16 @@ VănFlow là website hỗ trợ học sinh học môn Ngữ văn thông qua vi�
 - Học sinh.
 - Giáo viên.
 - Quản trị viên.
+
+## 3. Mục tiêu
+ 
+- Giúp học sinh đọc hiểu tác phẩm và xây dựng dàn ý rõ ràng.
+- Hỗ trợ học sinh viết bài và nhận phản hồi cụ thể.
+- Giúp giáo viên tạo bài tập và chấm bài thuận tiện.
+ 
+## 4. Phạm vi dự án
+ 
+- Giao diện đa vai trò: học sinh, giáo viên và quản trị viên.
+- Quản lý tác phẩm, nhân vật và sự kiện.
+- Quản lý dàn ý, bài viết, bài tập và kết quả kiểm tra.
+- Dữ liệu mẫu phục vụ cho các thao tác CRUD.
