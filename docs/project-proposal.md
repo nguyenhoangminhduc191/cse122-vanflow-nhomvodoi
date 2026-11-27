@@ -30,3 +30,10 @@ VănFlow là website hỗ trợ học sinh học môn Ngữ văn thông qua vi�
 - JavaScript: xử lý tương tác của người dùng.
 - JSON Server: tạo API giả lập để lưu và truy xuất dữ liệu.
 - Git và GitHub: quản lý mã nguồn và làm việc nhóm.
+
+## 6. Kết quả mong đợi
+ 
+- Hoàn thành website với các vai trò học sinh, giáo viên và quản trị viên.
+- Các thao tác thêm, sửa, xóa và xem dữ liệu hoạt động với dữ liệu mẫu.
+- Giao diện hiển thị tốt trên máy tính và điện thoại.
+- Hoàn thành tài liệu, mã nguồn và video minh họa theo yêu cầu môn học.
