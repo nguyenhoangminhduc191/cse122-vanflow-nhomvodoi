@@ -17,3 +17,13 @@
 | Tạo dàn ý bài viết | `student-outline.html` | Chưa phân công | Chưa hoàn thành |
 | Viết bài | `student-writing.html` | Chưa phân công | Chưa hoàn thành |
 | Làm bài kiểm tra | `student-quiz.html` | Chưa phân công | Chưa hoàn thành |
+
+## 3. Teacher
+ 
+| Màn hình | File | Người phụ trách | Trạng thái |
+| --- | --- | --- | --- |
+| Bảng điều khiển giáo viên | `teacher-dashboard.html` | Chưa phân công | Chưa hoàn thành |
+| Quản lý tác phẩm | `teacher-work-manage.html` | Chưa phân công | Chưa hoàn thành |
+| Xây dựng dàn ý | `teacher-outline-build.html` | Chưa phân công | Chưa hoàn thành |
+| Giao bài tập | `teacher-assignment.html` | Chưa phân công | Chưa hoàn thành |
+| Chấm bài | `teacher-grading.html` | Chưa phân công | Chưa hoàn thành |
