@@ -35,3 +35,17 @@
 | Bảng điều khiển quản trị | `admin-dashboard.html` | Chưa phân công | Chưa hoàn thành |
 | Quản lý người dùng | `admin-user-management.html` | Chưa phân công | Chưa hoàn thành |
 | Cấu hình hệ thống | `admin-config.html` | Chưa phân công | Chưa hoàn thành |
+
+## 5. Màn hình chung
+ 
+| Màn hình | File | Người phụ trách | Trạng thái |
+| --- | --- | --- | --- |
+| Trang chủ | `index.html` | Chưa phân công | Chưa hoàn thành |
+| Đăng nhập | `login.html` | Chưa phân công | Chưa hoàn thành |
+| Đăng ký | `register.html` | Chưa phân công | Chưa hoàn thành |
+| Quên mật khẩu | `forgot-password.html` | Chưa phân công | Chưa hoàn thành |
+| Hồ sơ cá nhân | `profile.html` | Chưa phân công | Chưa hoàn thành |
+| Cài đặt | `settings.html` | Chưa phân công | Chưa hoàn thành |
+| Thông báo | `notifications.html` | Chưa phân công | Chưa hoàn thành |
+| Không có quyền truy cập | `403.html` | Chưa phân công | Chưa hoàn thành |
+| Không tìm thấy trang | `404.html` | Chưa phân công | Chưa hoàn thành |
