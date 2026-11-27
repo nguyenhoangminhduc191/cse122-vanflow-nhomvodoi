@@ -7,3 +7,13 @@
 | Trang chủ | `index.html` | Chưa phân công | Chưa hoàn thành |
 | Xem trước tác phẩm | `visitor-preview.html` | Chưa phân công | Chưa hoàn thành |
 | Đăng ký | `register.html` | Chưa phân công | Chưa hoàn thành |
+
+## 2. Student
+ 
+| Màn hình | File | Người phụ trách | Trạng thái |
+| --- | --- | --- | --- |
+| Bảng điều khiển học sinh | `student-dashboard.html` | Chưa phân công | Chưa hoàn thành |
+| Xem tác phẩm | `student-work-view.html` | Chưa phân công | Chưa hoàn thành |
+| Tạo dàn ý bài viết | `student-outline.html` | Chưa phân công | Chưa hoàn thành |
+| Viết bài | `student-writing.html` | Chưa phân công | Chưa hoàn thành |
+| Làm bài kiểm tra | `student-quiz.html` | Chưa phân công | Chưa hoàn thành |
