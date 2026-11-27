@@ -22,3 +22,11 @@ VănFlow là website hỗ trợ học sinh học môn Ngữ văn thông qua vi�
 - Quản lý tác phẩm, nhân vật và sự kiện.
 - Quản lý dàn ý, bài viết, bài tập và kết quả kiểm tra.
 - Dữ liệu mẫu phục vụ cho các thao tác CRUD.
+
+## 5. Công nghệ dự kiến
+ 
+- HTML: dựng cấu trúc trang web.
+- CSS: định dạng màu sắc, chữ và bố cục.
+- JavaScript: xử lý tương tác của người dùng.
+- JSON Server: tạo API giả lập để lưu và truy xuất dữ liệu.
+- Git và GitHub: quản lý mã nguồn và làm việc nhóm.
