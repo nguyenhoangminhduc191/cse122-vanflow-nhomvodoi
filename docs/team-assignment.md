@@ -5,7 +5,7 @@
 | Thành viên | Tài khoản GitHub | Mã nhiệm vụ | Trạng thái xác nhận |
 | --- | --- | --- | --- |
 | Thành viên 1 | `nguyenhoangminhduc191` | SV1 | Xác nhận |
-| Thành viên 2 | Chưa cập nhật | Chưa xác nhận | Chờ xác nhận |
+| Thành viên 2 | `hoanganh2007cv-cmyk` | SV2 | Xác nhận |
 | Thành viên 3 | Chưa cập nhật | Chưa xác nhận | Chờ xác nhận |
 
 ## 2. Phân chia nhiệm vụ
@@ -13,7 +13,7 @@
 | Mã nhiệm vụ | Nội dung chính | Người phụ trách | Trạng thái |
 | --- | --- | --- | --- |
 | SV1 | Guest và Student: đọc tác phẩm, dàn ý, viết bài, kiểm tra; giao diện chung và responsive. | Nguyễn Hoàng Minh Đức | Đang làm |
-| SV2 | Teacher: quản lý tác phẩm, dàn ý, bài tập và chấm bài; JavaScript, dữ liệu/mock API, review PR. | Chờ xác nhận | Chưa bắt đầu |
+| SV2 | Teacher: quản lý tác phẩm, dàn ý, bài tập và chấm bài; JavaScript, dữ liệu/mock API, review PR. | Đỗ Hoàng Anh | Đang làm |
 | SV3 | Admin: điều hướng, dashboard, accessibility, JavaScript/dữ liệu, responsive, tích hợp và release. | Chờ xác nhận | Chưa bắt đầu |
  
 Mỗi thành viên đều phải trực tiếp thực hiện HTML, CSS, JavaScript, Git/GitHub và quay video giải thích phần của mình.
