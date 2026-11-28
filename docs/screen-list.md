@@ -4,19 +4,19 @@
  
 | Màn hình | File | Người phụ trách | Trạng thái |
 | --- | --- | --- | --- |
-| Trang chủ | `index.html` | Chưa phân công | Chưa hoàn thành |
-| Xem trước tác phẩm | `visitor-preview.html` | Chưa phân công | Chưa hoàn thành |
-| Đăng ký | `register.html` | Chưa phân công | Chưa hoàn thành |
+| Trang chủ | `index.html` | Nguyễn Hoàng Minh Đức | Đang làm |
+| Xem trước tác phẩm | `visitor-preview.html` | Nguyễn Hoàng Minh Đức | Đang làm |
+| Đăng ký | `register.html` | Nguyễn Hoàng Minh Đức | Đang làm |
 
 ## 2. Student
  
 | Màn hình | File | Người phụ trách | Trạng thái |
 | --- | --- | --- | --- |
-| Bảng điều khiển học sinh | `student-dashboard.html` | Chưa phân công | Chưa hoàn thành |
-| Xem tác phẩm | `student-work-view.html` | Chưa phân công | Chưa hoàn thành |
-| Tạo dàn ý bài viết | `student-outline.html` | Chưa phân công | Chưa hoàn thành |
-| Viết bài | `student-writing.html` | Chưa phân công | Chưa hoàn thành |
-| Làm bài kiểm tra | `student-quiz.html` | Chưa phân công | Chưa hoàn thành |
+| Bảng điều khiển học sinh | `student-dashboard.html` | Nguyễn Hoàng Minh Đức | Chưa hoàn thành |
+| Xem tác phẩm | `student-work-view.html` | Nguyễn Hoàng Minh Đức | Chưa hoàn thành |
+| Tạo dàn ý bài viết | `student-outline.html` | Nguyễn Hoàng Minh Đức | Chưa hoàn thành |
+| Viết bài | `student-writing.html` | Nguyễn Hoàng Minh Đức | Chưa hoàn thành |
+| Làm bài kiểm tra | `student-quiz.html` | Nguyễn Hoàng Minh Đức | Chưa hoàn thành |
 
 ## 3. Teacher
  
