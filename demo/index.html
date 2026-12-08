@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VănFlow - Học Văn hiệu quả</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <section id="login-screen" class="login-screen">
+    <div class="login-brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6c-2-1.6-4.5-2-8-2v14c3.5 0 6 .4 8 2 2-1.6 4.5-2 8-2V4c-3.5 0-6 .4-8 2z"/><path d="M12 6v14"/></svg>
+        <span id="brand-name">VănFlow</span>
+      </div>
+      <h1 id="brand-hero">Học Văn theo cách của bạn</h1>
+      <p id="brand-tagline">Đọc hiểu tác phẩm, lập dàn ý, viết bài và luyện tập trên một nền tảng đơn giản, trực quan.</p>
+      <ul class="brand-points">
+        <li><strong>Lớp học rõ ràng</strong> — mỗi học sinh thuộc một lớp, có giáo viên phụ trách.</li>
+        <li><strong>Bài tập có hạn nộp</strong> — đếm ngược thời gian, không bỏ lỡ deadline.</li>
+        <li><strong>Bảng điểm minh bạch</strong> — giáo viên chấm, học sinh xem kèm nhận xét.</li>
+      </ul>
+      <p class="brand-note">Bản demo tương tác · dữ liệu mẫu lưu trong trình duyệt của bạn</p>
+    </div>
+    <div class="login-card">
+      <h2>Đăng nhập</h2>
+      <p class="login-sub">Chọn nhanh một tài khoản demo hoặc nhập email.</p>
+      <div id="quick-accounts" class="quick-accounts"></div>
+      <div class="login-divider"><span>hoặc</span></div>
+      <form id="login-form" class="login-form">
+        <label>Email
+          <input type="email" id="login-email" required placeholder="ban@vanflow.local" autocomplete="username">
+        </label>
+        <label>Mật khẩu
+          <input type="password" id="login-password" required placeholder="demo123" autocomplete="current-password">
+        </label>
+        <p class="form-note">Mật khẩu chung cho mọi tài khoản demo: <code>demo123</code></p>
+        <p id="login-error" class="form-error" hidden></p>
+        <button type="submit" class="btn btn-primary btn-block">Đăng nhập</button>
+      </form>
+    </div>
+  </section>
+
+  <div id="app" hidden>
+    <div id="announce-bar" class="announce-bar" hidden>
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 11l14-5v12L3 13v-2z"/><path d="M17 8a4 4 0 010 8"/></svg>
+      <span id="announce-text"></span>
+    </div>
+    <header class="topbar">
+      <button class="topbar-logo" data-action="go-home" aria-label="Về trang tổng quan">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 6c-2-1.6-4.5-2-8-2v14c3.5 0 6 .4 8 2 2-1.6 4.5-2 8-2V4c-3.5 0-6 .4-8 2z"/><path d="M12 6v14"/></svg>
+        <span id="topbar-site-name">VănFlow</span>
+      </button>
+      <div class="topbar-right">
+        <span id="role-badge" class="role-badge"></span>
+        <button id="user-chip" class="user-chip" data-action="open-account"></button>
+        <button class="btn btn-ghost" data-action="logout">Đăng xuất</button>
+      </div>
+    </header>
+    <div class="shell">
+      <nav id="sidebar" class="sidebar" aria-label="Điều hướng chính"></nav>
+      <main id="main" class="main"></main>
+    </div>
+  </div>
+
+  <dialog id="modal" class="modal">
+    <div class="modal-head">
+      <h3 id="modal-title"></h3>
+      <button class="icon-btn" data-action="close-modal" aria-label="Đóng">✕</button>
+    </div>
+    <div id="modal-body" class="modal-body"></div>
+  </dialog>
+
+  <div id="drawer-scrim" class="drawer-scrim" hidden data-action="close-drawer"></div>
+  <aside id="drawer" class="drawer" hidden aria-label="Chi tiết">
+    <div class="modal-head">
+      <h3 id="drawer-title"></h3>
+      <button class="icon-btn" data-action="close-drawer" aria-label="Đóng">✕</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <div id="toast" class="toast" role="status"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

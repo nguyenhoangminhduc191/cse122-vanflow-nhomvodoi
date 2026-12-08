@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B5F57"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
+    <linearGradient id="gBan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B5F57"/><stop offset=".6" stop-color="#0F766E"/><stop offset="1" stop-color="#1D4ED8"/></linearGradient>
+    <linearGradient id="gBtn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#0B5F57"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity=".07"/></filter>
+  </defs>
+  <rect width="1440" height="1024" fill="#F4F7F6"/>
+  <rect width="1440" height="36" fill="#FEF3C7"/>
+  <text x="720" y="23" font-size="12.5" font-weight="600" fill="#92400E" text-anchor="middle">Tuần 12: nộp bài phân tích Chí Phèo trước hạn 48 giờ tới. Xem mục Bài tập để biết chi tiết.</text>
+  <rect y="36" width="1440" height="58" fill="url(#gTop)"/>
+  <rect x="60" y="50" width="30" height="30" rx="8" fill="#FFFFFF" fill-opacity=".16"/>
+  <path d="M68 58c-1.6-1.2-3.4-1.5-6-1.5v11c2.6 0 4.4.3 6 1.5 1.6-1.2 3.4-1.5 6-1.5v-11c-2.6 0-4.4.3-6 1.5z M68 58v11" stroke="#FFFFFF" stroke-width="1.4" fill="none"/>
+  <text x="100" y="71" font-size="19" font-weight="800" fill="#FFFFFF">VănFlow</text>
+  <rect x="1060" y="52" width="88" height="26" rx="999" fill="#FFFFFF" fill-opacity=".16" stroke="#FFFFFF" stroke-opacity=".3"/>
+  <text x="1104" y="69" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">HỌC SINH</text>
+  <rect x="1158" y="49" width="152" height="32" rx="999" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".25"/>
+  <circle cx="1176" cy="65" r="12" fill="#A855F7"/><text x="1176" y="69" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">MA</text>
+  <text x="1194" y="70" font-size="13" font-weight="600" fill="#FFFFFF">Lê Minh Anh</text>
+  <text x="1330" y="70" font-size="13" font-weight="600" fill="#D7F5F0">Đăng xuất</text>
+
+  <g font-size="14" font-weight="600">
+    <rect x="60" y="140" width="230" height="40" rx="12" fill="url(#gBtn)"/><text x="100" y="165" fill="#FFFFFF">Tổng quan</text>
+    <text x="100" y="215" fill="#475569">Bài tập cần làm</text><rect x="242" y="199" width="26" height="20" rx="999" fill="#F59E0B"/><text x="255" y="213" font-size="11" font-weight="700" fill="#451A03" text-anchor="middle">2</text>
+    <text x="100" y="265" fill="#475569">Bảng điểm</text>
+    <text x="100" y="315" fill="#475569">Thư viện tác phẩm</text>
+  </g>
+  <g fill="#94A3B8" font-size="11.5"><text x="73" y="372">Bản demo tương tác</text><text x="73" y="390">Dữ liệu lưu trong trình duyệt ·</text><text x="73" y="408">2026</text></g>
+
+  <rect x="320" y="140" width="88" height="22" rx="999" fill="#E6F2F1"/><text x="364" y="155" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">HỌC SINH</text>
+  <text x="320" y="192" font-size="26" font-weight="800" fill="#0F172A">Chào Anh!</text>
+  <text x="320" y="216" font-size="14" fill="#475569">Theo dõi lớp học, hạn nộp và điểm số của bạn.</text>
+
+  <rect x="320" y="236" width="1060" height="120" rx="20" fill="url(#gBan)" filter="url(#sh)"/>
+  <rect x="344" y="262" width="68" height="68" rx="16" fill="#FFFFFF" fill-opacity=".18"/>
+  <text x="378" y="303" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">10A1</text>
+  <text x="432" y="284" font-size="24" font-weight="800" fill="#FFFFFF">Lớp 10A1</text>
+  <text x="432" y="310" font-size="13" fill="#FFFFFF" fill-opacity=".92">Giáo viên phụ trách: <tspan font-weight="700">Nguyễn Thị Lan</tspan></text>
+  <text x="432" y="332" font-size="12.5" fill="#FFFFFF" fill-opacity=".85">Sĩ số: <tspan font-weight="700">4 học sinh</tspan> · Liên hệ: co.lan@vanflow.local</text>
+
+  <g filter="url(#sh)">
+    <rect x="320" y="372" width="253" height="150" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="589" y="372" width="253" height="150" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="858" y="372" width="253" height="150" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="1127" y="372" width="253" height="150" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  </g>
+  <circle cx="1358" cy="510" r="43" fill="#FDE8E8"/><circle cx="1089" cy="510" r="43" fill="#E6F2F1"/><circle cx="820" cy="510" r="43" fill="#DBEAFE"/><circle cx="551" cy="510" r="43" fill="#FEF3C7"/>
+  <g font-size="12.5" font-weight="600" fill="#475569">
+    <text x="340" y="406">Bài tập cần làm</text><text x="609" y="406">Đang chờ chấm</text><text x="878" y="406">Điểm trung bình</text><text x="1147" y="406">Hạn gần nhất</text>
+  </g>
+  <g font-weight="800">
+    <text x="340" y="452" font-size="30" fill="#B45309">2</text><text x="609" y="452" font-size="30" fill="#2563EB">1</text><text x="878" y="452" font-size="30" fill="#0B5F57">8.7</text><text x="1147" y="448" font-size="22" fill="#DC2626">Quá hạn 2 ngày</text>
+  </g>
+  <g font-size="12" fill="#64748B">
+    <text x="340" y="498">gồm cả bài quá hạn</text><text x="609" y="498">bài đã nộp</text><text x="878" y="498">trên các bài đã chấm</text><text x="1147" y="498">Cảm nhận khổ cuối Viếng lăng Bác</text>
+  </g>
+
+  <rect x="320" y="548" width="5" height="19" rx="2.5" fill="url(#gBan)"/><text x="334" y="563" font-size="16.5" font-weight="700" fill="#0F172A">Hạn nộp sắp tới</text>
+  <g filter="url(#sh)">
+    <rect x="320" y="580" width="1060" height="84" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="320" y="676" width="1060" height="84" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  </g>
+  <rect x="340" y="600" width="44" height="44" rx="12" fill="#FEF3C7"/><path d="M354 630l6-14 10 10-14 6z" fill="#B45309"/>
+  <text x="400" y="612" font-size="15" font-weight="700" fill="#0F172A">Cảm nhận khổ cuối Viếng lăng Bác</text>
+  <rect x="400" y="624" width="66" height="22" rx="999" fill="#E6F2F1"/><text x="433" y="639" font-size="11" font-weight="700" fill="#0B5F57" text-anchor="middle">Bài viết</text>
+  <text x="476" y="639" font-size="12.5" fill="#64748B">Viếng lăng Bác · Lớp 10A1 · Hạn 11:16 04/12</text>
+  <rect x="740" y="624" width="70" height="22" rx="999" fill="#FEE2E2"/><text x="775" y="639" font-size="11" font-weight="700" fill="#DC2626" text-anchor="middle">Quá hạn</text>
+  <text x="1258" y="612" font-size="12.5" font-weight="700" fill="#DC2626" text-anchor="end">Quá hạn 2 ngày</text>
+  <rect x="1280" y="622" width="80" height="32" rx="10" fill="url(#gBtn)"/><text x="1320" y="643" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Làm bài</text>
+  <rect x="340" y="696" width="44" height="44" rx="12" fill="#FEF3C7"/><path d="M354 726l6-14 10 10-14 6z" fill="#B45309"/>
+  <text x="400" y="708" font-size="15" font-weight="700" fill="#0F172A">Đoạn văn: Bát cháo hành</text>
+  <rect x="400" y="720" width="66" height="22" rx="999" fill="#E6F2F1"/><text x="433" y="735" font-size="11" font-weight="700" fill="#0B5F57" text-anchor="middle">Bài viết</text>
+  <text x="476" y="735" font-size="12.5" fill="#64748B">Chí Phèo · Lớp 10A1 · Hạn 20:00 08/12</text>
+  <rect x="720" y="720" width="78" height="22" rx="999" fill="#FEF3C7"/><text x="759" y="735" font-size="11" font-weight="700" fill="#B45309" text-anchor="middle">Chưa làm</text>
+  <text x="1258" y="708" font-size="12.5" font-weight="700" fill="#15803D" text-anchor="end">Còn 4 ngày</text>
+  <rect x="1280" y="718" width="80" height="32" rx="10" fill="url(#gBtn)"/><text x="1320" y="739" font-size="12.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Làm bài</text>
+
+  <rect x="320" y="788" width="5" height="19" rx="2.5" fill="url(#gBan)"/><text x="334" y="803" font-size="16.5" font-weight="700" fill="#0F172A">Điểm gần đây</text>
+  <g filter="url(#sh)">
+    <rect x="320" y="820" width="1060" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <rect x="320" y="904" width="1060" height="72" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  </g>
+  <rect x="340" y="834" width="44" height="44" rx="12" fill="#FEF3C7"/><path d="M354 864l6-14 10 10-14 6z" fill="#B45309"/>
+  <text x="400" y="852" font-size="14.5" font-weight="700" fill="#0F172A">Phân tích nhân vật Chí Phèo</text>
+  <text x="400" y="874" font-size="12.5" fill="#64748B">Bài viết mạch lạc, luận điểm rõ. Thêm câu chuyển giữa các phần sẽ tốt hơn.</text>
+  <rect x="1308" y="842" width="52" height="28" rx="999" fill="#DCFCE7"/><text x="1334" y="861" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">8.7</text>
+  <rect x="340" y="918" width="44" height="44" rx="12" fill="#FEF9C3"/><path d="M352 940l6 6 12-12" stroke="#15803D" stroke-width="2.4" fill="none"/>
+  <text x="400" y="936" font-size="14.5" font-weight="700" fill="#0F172A">Trắc nghiệm: Lão Hạc</text>
+  <text x="400" y="958" font-size="12.5" fill="#64748B">Làm tốt, cần chú ý chi tiết cuối truyện.</text>
+  <rect x="1308" y="926" width="52" height="28" rx="999" fill="#DCFCE7"/><text x="1334" y="945" font-size="13" font-weight="800" fill="#15803D" text-anchor="middle">8.5</text>
+</svg>

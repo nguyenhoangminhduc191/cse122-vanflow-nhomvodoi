@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="980" viewBox="0 0 1500 980" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#64748B"/>
+    </marker>
+    <marker id="arT" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#0F766E"/>
+    </marker>
+    <marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2563EB"/>
+    </marker>
+    <marker id="arP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#7C3AED"/>
+    </marker>
+  </defs>
+  <rect width="1500" height="980" fill="#F4F7F6"/>
+  <text x="48" y="48" font-size="24" font-weight="800" fill="#0F172A">User flow — vòng học tập khép kín giữa ba vai trò</text>
+
+  <rect x="60" y="80" width="440" height="40" rx="12" fill="#E6F2F1"/><text x="280" y="105" font-size="14" font-weight="700" fill="#0B5F57" text-anchor="middle">HỌC SINH</text>
+  <rect x="530" y="80" width="440" height="40" rx="12" fill="#DBEAFE"/><text x="750" y="105" font-size="14" font-weight="700" fill="#1D4ED8" text-anchor="middle">GIÁO VIÊN</text>
+  <rect x="1000" y="80" width="440" height="40" rx="12" fill="#EDE9FE"/><text x="1220" y="105" font-size="14" font-weight="700" fill="#6D28D9" text-anchor="middle">QUẢN TRỊ VIÊN</text>
+
+  <rect x="640" y="140" width="220" height="44" rx="999" fill="#0F172A"/>
+  <text x="750" y="167" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">Mở web → Đăng nhập</text>
+  <path d="M750 184v22" stroke="#64748B" stroke-width="1.6" marker-end="url(#ar)"/>
+  <path d="M750 210l70 34-70 34-70-34z" fill="#FFFFFF" stroke="#64748B" stroke-width="1.6"/>
+  <text x="750" y="249" font-size="12" font-weight="700" fill="#334155" text-anchor="middle">Vai trò?</text>
+  <g fill="none" stroke-width="1.6">
+    <path d="M680 244H280v52" stroke="#0F766E" marker-end="url(#arT)"/>
+    <path d="M750 278v18" stroke="#2563EB" marker-end="url(#arB)"/>
+    <path d="M820 244h400v52" stroke="#7C3AED" marker-end="url(#arP)"/>
+  </g>
+
+  <g font-size="12.5" font-weight="600">
+    <rect x="100" y="300" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#0F766E"/><text x="280" y="322" fill="#0F172A" text-anchor="middle">Xem bài tập cần làm</text><text x="280" y="340" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">lọc trạng thái · đếm ngược hạn nộp</text>
+    <rect x="100" y="382" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#0F766E"/><text x="280" y="404" fill="#0F172A" text-anchor="middle">Làm bài: viết / dàn ý / trắc nghiệm</text><text x="280" y="422" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">trắc nghiệm tự chấm ngay khi nộp</text>
+    <rect x="100" y="464" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#0F766E"/><text x="280" y="486" fill="#0F172A" text-anchor="middle">Nộp bài</text><text x="280" y="504" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">trạng thái chuyển “Đang chờ chấm”</text>
+    <rect x="100" y="628" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#0F766E"/><text x="280" y="650" fill="#0F172A" text-anchor="middle">Xem điểm + nhận xét</text><text x="280" y="668" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">bảng điểm · điểm trung bình · tiến độ</text>
+    <rect x="100" y="710" width="360" height="44" rx="999" fill="#0F766E"/><text x="280" y="737" fill="#FFFFFF" text-anchor="middle">Hoàn thành vòng học tập</text>
+
+    <rect x="570" y="300" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#2563EB"/><text x="750" y="322" fill="#0F172A" text-anchor="middle">Giao bài tập có hạn nộp</text><text x="750" y="340" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">chọn lớp · loại bài · datetime hạn</text>
+    <rect x="570" y="382" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#2563EB"/><text x="750" y="404" fill="#0F172A" text-anchor="middle">Xem bài đã nộp (mục Chấm bài)</text><text x="750" y="422" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">badge số bài chờ chấm</text>
+    <rect x="570" y="464" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#2563EB"/><text x="750" y="486" fill="#0F172A" text-anchor="middle">Nhập điểm 0–10 + nhận xét</text><text x="750" y="504" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">modal chấm hoặc sửa bảng điểm</text>
+    <rect x="570" y="546" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#2563EB"/><text x="750" y="568" fill="#0F172A" text-anchor="middle">Lưu bảng điểm</text><text x="750" y="586" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">validate khoảng điểm · báo lỗi tại ô</text>
+
+    <rect x="1040" y="300" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#7C3AED"/><text x="1220" y="322" fill="#0F172A" text-anchor="middle">Quản lý người dùng &amp; lớp</text><text x="1220" y="340" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">thêm / sửa / xoá có hoàn tác</text>
+    <rect x="1040" y="382" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#7C3AED"/><text x="1220" y="404" fill="#0F172A" text-anchor="middle">Cấu hình tên web, màu, thông báo</text><text x="1220" y="422" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">áp dụng trực tiếp mọi vai trò</text>
+    <rect x="1040" y="464" width="360" height="52" rx="12" fill="#FFFFFF" stroke="#7C3AED"/><text x="1220" y="486" fill="#0F172A" text-anchor="middle">Bật/tắt tính năng · khôi phục dữ liệu</text><text x="1220" y="504" font-size="11" font-weight="400" fill="#64748B" text-anchor="middle">thư viện tác phẩm · vùng nguy hiểm</text>
+  </g>
+
+  <g fill="none" stroke-width="1.6">
+    <path d="M280 352v30M280 434v30M280 516v112M280 680v30" stroke="#0F766E" marker-end="url(#arT)"/>
+    <path d="M750 352v30M750 434v30M750 516v30" stroke="#2563EB" marker-end="url(#arB)"/>
+    <path d="M1220 352v30M1220 434v30" stroke="#7C3AED" marker-end="url(#arP)"/>
+    <path d="M460 490h60v-82h50" stroke="#0F766E" marker-end="url(#arT)"/>
+    <path d="M570 572H500v82h-40" stroke="#2563EB" marker-end="url(#arB)"/>
+    <path d="M1040 408H980v-96h-50M1040 408H980v-96H460v-82h0" stroke="#7C3AED" stroke-dasharray="5 4" marker-end="url(#arP)"/>
+  </g>
+  <g font-size="11" font-weight="600">
+    <text x="470" y="478" fill="#0B5F57">bài nộp</text>
+    <text x="470" y="642" fill="#1D4ED8">điểm + nhận xét</text>
+    <text x="985" y="300" fill="#6D28D9">cấu hình áp dụng mọi vai trò</text>
+  </g>
+  <rect x="60" y="800" width="1380" height="120" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="84" y="832" font-size="15" font-weight="700" fill="#0F172A">Ghi chú luồng</text>
+  <g font-size="12.5" fill="#475569">
+    <text x="84" y="858">· Dữ liệu demo lưu trong localStorage từng trình duyệt: mỗi người xem có bản sao riêng, thao tác không ảnh hưởng nhau.</text>
+    <text x="84" y="880">· Xoá bài giao / người dùng đều có toast hoàn tác 6 giây; khôi phục dữ liệu mẫu luôn hỏi xác nhận trước.</text>
+    <text x="84" y="902">· Luồng trắc nghiệm: chọn đáp án → phản hồi đúng/sai ngay → hết 3 câu tự tính điểm và ghi vào bảng điểm.</text>
+  </g>
+</svg>

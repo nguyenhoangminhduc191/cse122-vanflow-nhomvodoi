@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2260" viewBox="0 0 1440 2260" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <rect width="1440" height="2260" fill="#FFFFFF"/>
+  <g font-size="12" fill="#6B7280">
+    <text x="40" y="32" font-size="16" font-weight="700" fill="#374151">Wireframe — Học sinh (3 khung: Tổng quan · Bài tập cần làm · Bảng điểm)</text>
+    <text x="40" y="52">Mức fidelty thấp: chỉ bố cục và thứ bậc thông tin, không màu thương hiệu.</text>
+  </g>
+
+  <g transform="translate(0,70)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 1 · student-home</text>
+    <rect x="40" y="32" width="1360" height="640" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="26" fill="#E5E7EB"/><text x="720" y="49" text-anchor="middle">Thanh thông báo toàn cục (admin bật/tắt)</text>
+    <rect x="40" y="58" width="1360" height="40" fill="#D1D5DB"/><text x="60" y="83">Logo + tên web</text><text x="1380" y="83" text-anchor="end">Vai trò · người dùng · đăng xuất</text>
+    <rect x="60" y="118" width="200" height="36" fill="#9CA3AF"/><text x="70" y="141" fill="#FFFFFF">Nav 1 (active)</text>
+    <rect x="60" y="162" width="200" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="185">Nav 2 + badge số bài</text>
+    <rect x="60" y="206" width="200" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="229">Nav 3</text>
+    <rect x="60" y="250" width="200" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="273">Nav 4</text>
+    <rect x="300" y="118" width="120" height="20" fill="#E5E7EB"/><text x="306" y="132" font-size="10">eyebrow vai trò</text>
+    <rect x="300" y="146" width="300" height="26" fill="#D1D5DB"/><text x="306" y="164">Lời chào + tên học sinh</text>
+    <rect x="300" y="180" width="1080" height="86" fill="#E5E7EB" stroke="#9CA3AF" stroke-dasharray="4 3"/>
+    <text x="316" y="212">Banner lớp: tên lớp · giáo viên phụ trách · sĩ số · liên hệ</text>
+    <text x="316" y="232" font-size="10">Thông tin bắt buộc theo yêu cầu đề bài</text>
+    <g fill="#E5E7EB" stroke="#9CA3AF">
+      <rect x="300" y="282" width="258" height="104"/><rect x="574" y="282" width="258" height="104"/><rect x="848" y="282" width="258" height="104"/><rect x="1122" y="282" width="258" height="104"/>
+    </g>
+    <text x="312" y="306">Thẻ: bài cần làm</text><text x="586" y="306">Thẻ: chờ chấm</text><text x="860" y="306">Thẻ: điểm TB</text><text x="1134" y="306">Thẻ: hạn gần nhất</text>
+    <rect x="300" y="402" width="200" height="18" fill="#D1D5DB"/><text x="306" y="415" font-size="10">Tiêu đề mục: hạn sắp tới</text>
+    <rect x="300" y="428" width="1080" height="62" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="452">Hàng bài tập: icon loại · tên · meta lớp/hạn · chip trạng thái</text><rect x="1280" y="444" width="84" height="30" fill="#9CA3AF"/><text x="1290" y="463" fill="#FFFFFF">Nút làm bài</text>
+    <rect x="300" y="498" width="1080" height="62" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="522">Hàng bài tập thứ hai (ưu tiên hạn gần nhất lên đầu)</text><rect x="1280" y="514" width="84" height="30" fill="#9CA3AF"/><text x="1290" y="533" fill="#FFFFFF">Nút làm bài</text>
+    <rect x="300" y="576" width="200" height="18" fill="#D1D5DB"/><text x="306" y="589" font-size="10">Tiêu đề mục: điểm gần đây</text>
+    <rect x="300" y="602" width="1080" height="52" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="632">Hàng điểm: tên bài · nhận xét giáo viên · pill điểm bên phải</text>
+  </g>
+
+  <g transform="translate(0,790)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 2 · student-tasks</text>
+    <rect x="40" y="32" width="1360" height="640" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="66" fill="#D1D5DB"/><text x="60" y="70">Topbar (cố định khi cuộn)</text>
+    <rect x="60" y="118" width="200" height="160" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="142">Sidebar dọc</text>
+    <rect x="300" y="118" width="420" height="36" fill="#E5E7EB" stroke="#9CA3AF"/>
+    <text x="312" y="141">Bộ lọc phân đoạn: Tất cả · Chưa làm · Quá hạn · Đã nộp · Đã chấm</text>
+    <g fill="#E5E7EB" stroke="#9CA3AF">
+      <rect x="300" y="170" width="1080" height="86"/><rect x="300" y="266" width="1080" height="86"/><rect x="300" y="362" width="1080" height="86"/><rect x="300" y="458" width="1080" height="86"/>
+    </g>
+    <text x="312" y="196">Hàng bài: icon loại bài</text><text x="312" y="216">Tên bài + mô tả ngắn</text><text x="312" y="236" font-size="10">Meta: tác phẩm · lớp · hạn nộp · chip đếm ngược</text>
+    <rect x="1260" y="196" width="104" height="34" fill="#9CA3AF"/><text x="1272" y="217" fill="#FFFFFF">Làm bài / Xem</text>
+    <text x="312" y="292">Hàng bài 2</text><text x="312" y="388">Hàng bài 3</text><text x="312" y="484">Hàng bài 4</text>
+    <rect x="300" y="560" width="1080" height="60" fill="none" stroke="#9CA3AF" stroke-dasharray="4 3"/><text x="312" y="594">Trạng thái rỗng: “Không có bài nào trong mục này” khi lọc hết kết quả</text>
+  </g>
+
+  <g transform="translate(0,1510)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 3 · student-grades</text>
+    <rect x="40" y="32" width="1360" height="640" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="66" fill="#D1D5DB"/><text x="60" y="70">Topbar</text>
+    <rect x="60" y="118" width="200" height="160" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="142">Sidebar dọc</text>
+    <rect x="300" y="118" width="240" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="141">Select sắp xếp: mới nhất / điểm cao / điểm thấp</text>
+    <rect x="300" y="170" width="1080" height="46" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="198">Thanh tiến độ: % bài đã chấm trên tổng bài được giao</text>
+    <rect x="300" y="232" width="1080" height="330" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <rect x="300" y="232" width="1080" height="40" fill="#E5E7EB"/><text x="312" y="257">Header bảng: Bài tập · Loại · Hạn nộp · Trạng thái · Điểm · Nhận xét</text>
+    <g stroke="#9CA3AF"><line x1="300" y1="312" x2="1380" y2="312"/><line x1="300" y1="352" x2="1380" y2="352"/><line x1="300" y1="392" x2="1380" y2="392"/><line x1="300" y1="432" x2="1380" y2="432"/><line x1="300" y1="472" x2="1380" y2="472"/></g>
+    <text x="312" y="296">Hàng điểm 1 (pill màu theo ngưỡng điểm)</text><text x="312" y="336">Hàng điểm 2</text><text x="312" y="376">Hàng điểm 3</text><text x="312" y="416">Hàng điểm 4</text><text x="312" y="456">Hàng chưa chấm: pill “—”</text>
+    <rect x="300" y="522" width="1080" height="40" fill="#E5E7EB"/><text x="312" y="547">Footer: điểm trung bình các bài đã chấm</text>
+    <text x="300" y="600" font-size="10">Bảng cuộn ngang trong khung riêng trên mobile, không tràn trang.</text>
+  </g>
+</svg>
