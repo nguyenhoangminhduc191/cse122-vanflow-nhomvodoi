@@ -67,6 +67,6 @@ Mốc sau dự kiến nối JSON Server làm API giả lập theo `docs/project-
 | --- | --- | --- |
 | Nguyễn Hoàng Minh Đức (`nguyenhoangminhduc191`) | SV1 — Guest/Student + giao diện chung | Đã xác nhận |
 | Đỗ Hoàng Anh (`hoanganh2007cv-cmyk`) | SV2 — Teacher + dữ liệu/review | Đã xác nhận |
-| Thành viên 3 | SV3 — Admin + tích hợp/release | Chờ xác nhận |
+| Đồng Văn Hữu Phát (`TLUxTLA) | SV3 — Admin + tích hợp/release | Đã xác nhận |
 
 Chi tiết phân công và việc từng mốc: `docs/team-assignment.md`, `docs/current-project-audit.md`.
