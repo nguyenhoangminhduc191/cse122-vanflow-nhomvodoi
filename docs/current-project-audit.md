@@ -9,7 +9,7 @@ Cập nhật: 08/12/2026 · dùng để đối chiếu trước mỗi mốc nộ
 | Repo public `cse122-vanflow-nhomvodoi` | Hoàn thành |
 | Nhánh `main`, `dev`, `feature/milestone-1` | Hoàn thành |
 | Nhánh `gh-pages` (phục vụ GitHub Pages) | Chuẩn bị xong bộ file, chờ upload |
-| Cộng tác viên | SV2 đã nhận lời mời; SV3 chưa xác nhận |
+| Cộng tác viên | SV2 đã nhận lời mời; SV3 đã xác nhận |
 
 ## 2. Tài liệu (docs/)
 
@@ -17,7 +17,7 @@ Cập nhật: 08/12/2026 · dùng để đối chiếu trước mỗi mốc nộ
 | --- | --- |
 | project-proposal.md | Hoàn thành, đã commit |
 | screen-list.md | Hoàn thành, đã commit; còn ô "Chưa phân công" chờ nhóm chốt |
-| team-assignment.md | SV1, SV2 đã xác nhận; SV3 "Chờ xác nhận" |
+| team-assignment.md | SV1, SV2 và SV3 đã xác nhận |
 | current-project-audit.md | File này |
 
 ## 3. Thiết kế (design/)
