@@ -32,9 +32,9 @@
  
 | Màn hình | File | Người phụ trách | Trạng thái |
 | --- | --- | --- | --- |
-| Bảng điều khiển quản trị | `admin-dashboard.html` | Chưa phân công | Chưa hoàn thành |
-| Quản lý người dùng | `admin-user-management.html` | Chưa phân công | Chưa hoàn thành |
-| Cấu hình hệ thống | `admin-config.html` | Chưa phân công | Chưa hoàn thành |
+| Bảng điều khiển quản trị | `admin-dashboard.html` | Đồng Văn Hữu Phát | Đang làm |
+| Quản lý người dùng | `admin-user-management.html` | Đồng Văn Hữu Phát | Đang làm |
+| Cấu hình hệ thống | `admin-config.html` | Đồng Văn Hữu Phát | Đang làm |
 
 ## 5. Màn hình chung
  
