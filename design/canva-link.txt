@@ -1,0 +1,8 @@
+Canva — "VănFlow – Mockup website" (thiết kế gốc Mức 1)
+https://canva.com/design/DAHcJM6Hbjo/K8OQsFJVepwp42Q9I1Ak6g/edit?ui=e30
+
+Ghi chú:
+- File Canva chứa 6 khung màn hình: 5 desktop 1440x1024 và 1 mobile 390x844.
+- Ảnh xuất từ Canva nằm trong design/screens/ (01..06).
+- Chủ repo: bật chia sẻ "Anyone with the link = Viewer" rồi dán link xem vào README.md.
+- Các file SVG trong design/ là bản hệ thống hoá lại từ thiết kế Canva để đưa vào repo.

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="gAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#0B5F57"/>
+    </linearGradient>
+    <linearGradient id="gBanner" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0B5F57"/><stop offset=".6" stop-color="#0F766E"/><stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity=".08"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="#F4F7F6"/>
+  <text x="48" y="56" font-size="28" font-weight="800" fill="#0F172A">VănFlow — Design System</text>
+  <text x="48" y="80" font-size="13" fill="#475569">Nguồn sự thật cho màu, chữ và thành phần · đồng bộ với css/style.css của demo tương tác</text>
+
+  <text x="48" y="122" font-size="16" font-weight="700" fill="#0F766E">1 · Bảng màu</text>
+  <g font-size="12" font-weight="700">
+    <rect x="48" y="140" width="130" height="56" rx="12" fill="#0F766E"/><text x="48" y="214" fill="#0F172A">Accent</text><text x="48" y="230" font-size="11" font-weight="400" fill="#64748B">#0F766E</text>
+    <rect x="190" y="140" width="130" height="56" rx="12" fill="#0B5F57"/><text x="190" y="214" fill="#0F172A">Accent deep</text><text x="190" y="230" font-size="11" font-weight="400" fill="#64748B">#0B5F57</text>
+    <rect x="332" y="140" width="130" height="56" rx="12" fill="#2563EB"/><text x="332" y="214" fill="#0F172A">Info blue</text><text x="332" y="230" font-size="11" font-weight="400" fill="#64748B">#2563EB</text>
+    <rect x="474" y="140" width="130" height="56" rx="12" fill="#B45309"/><text x="474" y="214" fill="#0F172A">Warn amber</text><text x="474" y="230" font-size="11" font-weight="400" fill="#64748B">#B45309</text>
+    <rect x="616" y="140" width="130" height="56" rx="12" fill="#DC2626"/><text x="616" y="214" fill="#0F172A">Danger red</text><text x="616" y="230" font-size="11" font-weight="400" fill="#64748B">#DC2626</text>
+    <rect x="758" y="140" width="130" height="56" rx="12" fill="#15803D"/><text x="758" y="214" fill="#0F172A">Success green</text><text x="758" y="230" font-size="11" font-weight="400" fill="#64748B">#15803D</text>
+    <rect x="900" y="140" width="130" height="56" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/><text x="900" y="214" fill="#0F172A">Surface</text><text x="900" y="230" font-size="11" font-weight="400" fill="#64748B">#FFFFFF</text>
+    <rect x="1042" y="140" width="130" height="56" rx="12" fill="#0F172A"/><text x="1042" y="214" fill="#0F172A">Ink</text><text x="1042" y="230" font-size="11" font-weight="400" fill="#64748B">#0F172A</text>
+  </g>
+  <text x="48" y="252" font-size="11" fill="#64748B">Nền #F4F7F6 · đường kẻ #E2E8F0 · chữ phụ #475569 / #64748B · các tint nhạt sinh bằng color-mix từ 8 màu gốc</text>
+
+  <text x="48" y="284" font-size="16" font-weight="700" fill="#0F766E">2 · Typography — Be Vietnam Pro</text>
+  <text x="48" y="330" font-size="34" font-weight="800" fill="#0F172A">Học Văn theo cách của bạn</text>
+  <text x="48" y="364" font-size="24" font-weight="800" fill="#0F172A">Chào Anh! — tiêu đề trang 26/800</text>
+  <text x="48" y="394" font-size="16" font-weight="700" fill="#0F172A">Hạn nộp sắp tới — tiêu đề mục 16.5/700</text>
+  <text x="48" y="420" font-size="14" fill="#475569">Body 14/400 — Đọc hiểu tác phẩm, lập dàn ý, viết bài và luyện tập.</text>
+  <text x="48" y="444" font-size="12" font-weight="600" fill="#64748B">Caption 12/600 — gồm cả bài quá hạn · nhãn thẻ thống kê</text>
+  <g font-size="12" fill="#475569">
+    <text x="700" y="330">Display 34–44 / 800 · letter-spacing -0.5px</text>
+    <text x="700" y="364">H1 26 / 800 · H2 16.5 / 700</text>
+    <text x="700" y="394">Body 14 / 400 · line-height 1.55</text>
+    <text x="700" y="420">Caption 12 / 600 · eyebrow 11.5 / 700 hoa</text>
+    <text x="700" y="444">Số điểm 30 / 800 · bảng 13.5 / 600</text>
+  </g>
+
+  <text x="48" y="492" font-size="16" font-weight="700" fill="#0F766E">3 · Thành phần</text>
+  <g filter="url(#sh)">
+    <rect x="48" y="510" width="150" height="40" rx="12" fill="url(#gAccent)"/>
+    <rect x="210" y="510" width="150" height="40" rx="12" fill="#FFFFFF" stroke="#0F766E"/>
+    <rect x="372" y="510" width="120" height="40" rx="12" fill="#E6F2F1"/>
+    <rect x="504" y="510" width="120" height="40" rx="12" fill="#FEE2E2"/>
+    <rect x="636" y="514" width="92" height="32" rx="10" fill="url(#gAccent)"/>
+  </g>
+  <text x="123" y="535" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Làm bài</text>
+  <text x="285" y="535" font-size="13" font-weight="700" fill="#0B5F57" text-anchor="middle">Xem bài nộp</text>
+  <text x="432" y="535" font-size="13" font-weight="700" fill="#0B5F57" text-anchor="middle">Ghost</text>
+  <text x="564" y="535" font-size="13" font-weight="700" fill="#DC2626" text-anchor="middle">Danger</text>
+  <text x="682" y="535" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">Btn sm</text>
+
+  <g font-size="11.5" font-weight="700">
+    <rect x="48" y="570" width="76" height="24" rx="999" fill="#E6F2F1"/><text x="86" y="586" fill="#0B5F57" text-anchor="middle">Bài viết</text>
+    <rect x="132" y="570" width="66" height="24" rx="999" fill="#DBEAFE"/><text x="165" y="586" fill="#1D4ED8" text-anchor="middle">Dàn ý</text>
+    <rect x="206" y="570" width="92" height="24" rx="999" fill="#FEF3C7"/><text x="252" y="586" fill="#B45309" text-anchor="middle">Trắc nghiệm</text>
+    <rect x="306" y="570" width="76" height="24" rx="999" fill="#FEE2E2"/><text x="344" y="586" fill="#DC2626" text-anchor="middle">Quá hạn</text>
+    <rect x="390" y="570" width="80" height="24" rx="999" fill="#FEF3C7"/><text x="430" y="586" fill="#B45309" text-anchor="middle">Chưa làm</text>
+    <rect x="478" y="570" width="76" height="24" rx="999" fill="#DCFCE7"/><text x="516" y="586" fill="#15803D" text-anchor="middle">Đã chấm</text>
+  </g>
+  <g font-size="13" font-weight="800">
+    <rect x="48" y="610" width="52" height="28" rx="999" fill="#DCFCE7"/><text x="74" y="629" fill="#15803D" text-anchor="middle">9.0</text>
+    <rect x="108" y="610" width="52" height="28" rx="999" fill="#FEF3C7"/><text x="134" y="629" fill="#B45309" text-anchor="middle">7.5</text>
+    <rect x="168" y="610" width="52" height="28" rx="999" fill="#FEE2E2"/><text x="194" y="629" fill="#DC2626" text-anchor="middle">4.0</text>
+    <rect x="228" y="610" width="52" height="28" rx="999" fill="#F1F5F9"/><text x="254" y="629" fill="#94A3B8" text-anchor="middle">—</text>
+  </g>
+  <text x="300" y="629" font-size="11" fill="#64748B">Score pill: tốt ≥8 · khá 6.5–7.9 · yếu &lt;6.5 · chưa chấm</text>
+
+  <rect x="48" y="656" width="260" height="40" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="64" y="681" font-size="13" fill="#94A3B8">ban@vanflow.local</text>
+  <rect x="330" y="664" width="46" height="24" rx="999" fill="#0F766E"/><circle cx="364" cy="676" r="9" fill="#FFFFFF"/>
+  <rect x="400" y="656" width="180" height="40" rx="12" fill="url(#gAccent)"/>
+  <text x="430" y="681" font-size="13" font-weight="600" fill="#FFFFFF">Tổng quan</text>
+  <rect x="592" y="656" width="180" height="40" rx="12" fill="none"/>
+  <text x="622" y="681" font-size="13" font-weight="600" fill="#475569">Bảng điểm</text>
+  <text x="790" y="681" font-size="11" fill="#64748B">Input · switch · nav active / idle</text>
+
+  <g filter="url(#sh)">
+    <rect x="820" y="510" width="332" height="186" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  </g>
+  <circle cx="1130" cy="680" r="43" fill="#FDE8E8"/>
+  <text x="840" y="546" font-size="12.5" font-weight="600" fill="#475569">Hạn gần nhất</text>
+  <text x="840" y="586" font-size="30" font-weight="800" fill="#DC2626">Quá hạn 2 ngày</text>
+  <text x="840" y="612" font-size="12" fill="#64748B">Cảm nhận khổ cuối Viếng lăng Bác</text>
+  <rect x="840" y="636" width="200" height="8" rx="4" fill="#E2E8F0"/>
+  <rect x="840" y="636" width="160" height="8" rx="4" fill="url(#gBanner)"/>
+  <text x="840" y="668" font-size="11" fill="#64748B">Stat card + progress · bo 16 · bóng đổ nhẹ</text>
+
+  <text x="48" y="742" font-size="16" font-weight="700" fill="#0F766E">4 · Nền tảng layout</text>
+  <rect x="48" y="760" width="86" height="52" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="146" y="760" width="86" height="52" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <rect x="244" y="772" width="86" height="28" rx="999" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="832" font-size="11" fill="#64748B">Radius 16 / 12 / 999</text>
+  <g fill="#0F766E">
+    <rect x="400" y="796" width="4" height="16"/><rect x="412" y="796" width="8" height="16"/><rect x="428" y="796" width="12" height="16"/><rect x="448" y="796" width="16" height="16"/><rect x="472" y="796" width="24" height="16"/>
+  </g>
+  <text x="400" y="832" font-size="11" fill="#64748B">Spacing 4 / 8 / 12 / 16 / 24</text>
+  <rect x="560" y="788" width="220" height="10" rx="5" fill="#E2E8F0"/>
+  <rect x="560" y="788" width="90" height="10" rx="5" fill="#0F766E"/>
+  <text x="560" y="832" font-size="11" fill="#64748B">Scrollbar riêng: track nền, thumb accent</text>
+  <rect x="820" y="760" width="332" height="52" rx="16" fill="url(#gBanner)"/>
+  <text x="840" y="791" font-size="13" font-weight="700" fill="#FFFFFF">Gradient banner: deep → accent → blue</text>
+  <text x="48" y="874" font-size="11" fill="#94A3B8">VănFlow · CSE122 · nhóm Vodoi · thiết kế gốc trên Canva, hệ thống hoá lại thành SVG để đưa vào repo</text>
+</svg>

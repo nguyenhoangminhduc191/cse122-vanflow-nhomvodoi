@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="2048" viewBox="0 0 1440 2048" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="gTop" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0B5F57"/><stop offset="1" stop-color="#0F766E"/></linearGradient>
+    <linearGradient id="gBtn" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#0B5F57"/></linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity=".07"/></filter>
+  </defs>
+  <rect width="1440" height="2048" fill="#F4F7F6"/>
+  <text x="40" y="32" font-size="16" font-weight="700" fill="#0F766E">Giáo viên — Sửa bảng điểm (khung 1) · Quản trị viên — Cấu hình website (khung 2)</text>
+
+  <g transform="translate(0,50)">
+    <rect width="1440" height="36" fill="#FEF3C7"/>
+    <text x="720" y="23" font-size="12.5" font-weight="600" fill="#92400E" text-anchor="middle">Tuần 12: nộp bài phân tích Chí Phèo trước hạn 48 giờ tới. Xem mục Bài tập để biết chi tiết.</text>
+    <rect y="36" width="1440" height="58" fill="url(#gTop)"/>
+    <text x="60" y="71" font-size="19" font-weight="800" fill="#FFFFFF">VănFlow</text>
+    <rect x="1052" y="52" width="96" height="26" rx="999" fill="#FFFFFF" fill-opacity=".16" stroke="#FFFFFF" stroke-opacity=".3"/>
+    <text x="1100" y="69" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">GIÁO VIÊN</text>
+    <rect x="1158" y="49" width="160" height="32" rx="999" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".25"/>
+    <circle cx="1176" cy="65" r="12" fill="#0F766E"/><text x="1176" y="69" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">TL</text>
+    <text x="1194" y="70" font-size="13" font-weight="600" fill="#FFFFFF">Nguyễn Thị Lan</text>
+    <text x="1338" y="70" font-size="13" font-weight="600" fill="#D7F5F0">Đăng xuất</text>
+    <g font-size="14" font-weight="600" fill="#475569">
+      <text x="100" y="165">Tổng quan</text><text x="100" y="215">Lớp học</text>
+      <rect x="60" y="240" width="230" height="40" rx="12" fill="url(#gBtn)"/><text x="100" y="265" fill="#FFFFFF">Sửa bảng điểm</text>
+      <text x="100" y="315">Giao bài tập</text><text x="100" y="365">Chấm bài</text>
+      <rect x="242" y="349" width="26" height="20" rx="999" fill="#F59E0B"/><text x="255" y="363" font-size="11" font-weight="700" fill="#451A03" text-anchor="middle">3</text>
+    </g>
+    <rect x="320" y="140" width="92" height="22" rx="999" fill="#E6F2F1"/><text x="366" y="155" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">GIÁO VIÊN</text>
+    <text x="320" y="192" font-size="26" font-weight="800" fill="#0F172A">Sửa bảng điểm</text>
+    <text x="320" y="216" font-size="14" fill="#475569">Nhập điểm (0–10) và nhận xét cho từng học sinh, rồi bấm lưu. Học sinh sẽ thấy ngay trong bảng điểm của mình.</text>
+    <rect x="320" y="240" width="180" height="40" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/><text x="336" y="265" font-size="13" fill="#0F172A">Lớp 10A1</text><path d="M478 258l6 6 6-6" stroke="#64748B" stroke-width="1.6" fill="none"/>
+    <rect x="516" y="240" width="300" height="40" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/><text x="532" y="265" font-size="13" fill="#0F172A">Kiểm tra 15 phút: Thơ hiện đại</text><path d="M794 258l6 6 6-6" stroke="#64748B" stroke-width="1.6" fill="none"/>
+    <rect x="1240" y="240" width="140" height="40" rx="12" fill="url(#gBtn)" filter="url(#sh)"/><text x="1310" y="265" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Lưu bảng điểm</text>
+    <rect x="320" y="300" width="1060" height="320" rx="16" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#sh)"/>
+    <rect x="320" y="300" width="1060" height="44" rx="16" fill="#E6F2F1"/><rect x="320" y="328" width="1060" height="16" fill="#E6F2F1"/>
+    <g font-size="11.5" font-weight="700" fill="#0B5F57"><text x="340" y="327">HỌC SINH</text><text x="700" y="327">TRẠNG THÁI</text><text x="880" y="327">ĐIỂM (0–10)</text><text x="1060" y="327">NHẬN XÉT</text></g>
+    <g>
+      <circle cx="356" cy="378" r="14" fill="#A855F7"/><text x="356" y="383" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">MA</text><text x="380" y="383" font-size="13.5" font-weight="600" fill="#0F172A">Lê Minh Anh</text>
+      <rect x="700" y="364" width="76" height="24" rx="999" fill="#DCFCE7"/><text x="738" y="380" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">Đã chấm</text>
+      <rect x="880" y="360" width="70" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="915" y="383" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">9</text>
+      <rect x="1060" y="360" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="1074" y="383" font-size="12.5" fill="#475569">Nắm chắc tác giả, tác phẩm. Phát huy!</text>
+      <line x1="320" y1="412" x2="1380" y2="412" stroke="#E2E8F0"/>
+      <circle cx="356" cy="446" r="14" fill="#0F766E"/><text x="356" y="451" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">QB</text><text x="380" y="451" font-size="13.5" font-weight="600" fill="#0F172A">Phạm Quốc Bảo</text>
+      <rect x="700" y="432" width="76" height="24" rx="999" fill="#DCFCE7"/><text x="738" y="448" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">Đã chấm</text>
+      <rect x="880" y="428" width="70" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="915" y="451" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">7.5</text>
+      <rect x="1060" y="428" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="1074" y="451" font-size="12.5" fill="#475569">Cần xem lại phần thơ hiện đại.</text>
+      <line x1="320" y1="480" x2="1380" y2="480" stroke="#E2E8F0"/>
+      <circle cx="356" cy="514" r="14" fill="#2563EB"/><text x="356" y="519" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">TH</text><text x="380" y="519" font-size="13.5" font-weight="600" fill="#0F172A">Trần Thu Hà</text>
+      <rect x="700" y="500" width="76" height="24" rx="999" fill="#DCFCE7"/><text x="738" y="516" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">Đã chấm</text>
+      <rect x="880" y="496" width="70" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="915" y="519" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">8</text>
+      <rect x="1060" y="496" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="1074" y="519" font-size="12.5" fill="#475569">Khá tốt.</text>
+      <line x1="320" y1="548" x2="1380" y2="548" stroke="#E2E8F0"/>
+      <circle cx="356" cy="582" r="14" fill="#C2410C"/><text x="356" y="587" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">ĐH</text><text x="380" y="587" font-size="13.5" font-weight="600" fill="#0F172A">Ngô Đức Huy</text>
+      <rect x="700" y="568" width="76" height="24" rx="999" fill="#DCFCE7"/><text x="738" y="584" font-size="11" font-weight="700" fill="#15803D" text-anchor="middle">Đã chấm</text>
+      <rect x="880" y="564" width="70" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="915" y="587" font-size="13" font-weight="700" fill="#0F172A" text-anchor="middle">6.5</text>
+      <rect x="1060" y="564" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/><text x="1074" y="587" font-size="12.5" fill="#475569">Cố gắng hơn ở bài sau.</text>
+    </g>
+    <text x="320" y="650" font-size="12" fill="#94A3B8">Ô điểm để trống sẽ giữ nguyên trạng thái hiện tại. Nhập điểm mới sẽ chuyển bài sang “Đã chấm”.</text>
+  </g>
+
+  <g transform="translate(0,1100)">
+    <rect width="1440" height="36" fill="#FEF3C7"/>
+    <text x="720" y="23" font-size="12.5" font-weight="600" fill="#92400E" text-anchor="middle">Tuần 12: nộp bài phân tích Chí Phèo trước hạn 48 giờ tới. Xem mục Bài tập để biết chi tiết.</text>
+    <rect y="36" width="1440" height="58" fill="url(#gTop)"/>
+    <text x="60" y="71" font-size="19" font-weight="800" fill="#FFFFFF">VănFlow</text>
+    <rect x="1030" y="52" width="118" height="26" rx="999" fill="#FFFFFF" fill-opacity=".16" stroke="#FFFFFF" stroke-opacity=".3"/>
+    <text x="1089" y="69" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">QUẢN TRỊ VIÊN</text>
+    <rect x="1158" y="49" width="160" height="32" rx="999" fill="#FFFFFF" fill-opacity=".12" stroke="#FFFFFF" stroke-opacity=".25"/>
+    <circle cx="1176" cy="65" r="12" fill="#2563EB"/><text x="1176" y="69" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle">QT</text>
+    <text x="1194" y="70" font-size="13" font-weight="600" fill="#FFFFFF">Đỗ Quản Trị</text>
+    <text x="1338" y="70" font-size="13" font-weight="600" fill="#D7F5F0">Đăng xuất</text>
+    <g font-size="14" font-weight="600" fill="#475569">
+      <text x="100" y="165">Tổng quan hệ thống</text><text x="100" y="215">Người dùng</text>
+      <rect x="60" y="240" width="230" height="40" rx="12" fill="url(#gBtn)"/><text x="100" y="265" fill="#FFFFFF">Cấu hình web</text>
+    </g>
+    <rect x="320" y="140" width="88" height="22" rx="999" fill="#E6F2F1"/><text x="364" y="155" font-size="10.5" font-weight="700" fill="#0F766E" text-anchor="middle">QUẢN TRỊ</text>
+    <text x="320" y="192" font-size="26" font-weight="800" fill="#0F172A">Cấu hình website</text>
+    <text x="320" y="216" font-size="14" fill="#475569">Mọi chỉnh sửa áp dụng trực tiếp lên giao diện của tất cả vai trò — thử đổi tên web hoặc màu chủ đạo và quan sát.</text>
+    <rect x="320" y="240" width="520" height="560" rx="16" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#sh)"/>
+    <text x="340" y="278" font-size="16.5" font-weight="700" fill="#0F172A">Nhận diện trang web</text>
+    <text x="340" y="308" font-size="12.5" font-weight="600" fill="#475569">Tên website</text>
+    <rect x="340" y="316" width="480" height="40" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/><text x="356" y="341" font-size="13" fill="#0F172A">VănFlow</text>
+    <text x="340" y="384" font-size="12.5" font-weight="600" fill="#475569">Tiêu đề lớn trang đăng nhập</text>
+    <rect x="340" y="392" width="480" height="40" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/><text x="356" y="417" font-size="13" fill="#0F172A">Học Văn theo cách của bạn</text>
+    <text x="340" y="460" font-size="12.5" font-weight="600" fill="#475569">Khẩu hiệu (tagline)</text>
+    <rect x="340" y="468" width="480" height="76" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="356" y="492" font-size="12.5" fill="#475569">Đọc hiểu tác phẩm, lập dàn ý, viết bài và luyện tập</text>
+    <text x="356" y="512" font-size="12.5" fill="#475569">trên một nền tảng đơn giản, trực quan.</text>
+    <text x="340" y="576" font-size="12.5" font-weight="600" fill="#475569">Màu chủ đạo</text>
+    <g>
+      <rect x="340" y="586" width="40" height="30" rx="8" fill="#0F766E"/>
+      <rect x="388" y="586" width="40" height="30" rx="8" fill="#0B5F57" stroke="#0F172A" stroke-width="2"/>
+      <rect x="436" y="586" width="40" height="30" rx="8" fill="#2563EB"/>
+      <rect x="484" y="586" width="40" height="30" rx="8" fill="#7C3AED"/>
+      <rect x="532" y="586" width="40" height="30" rx="8" fill="#C2410C"/>
+      <rect x="580" y="586" width="40" height="30" rx="8" fill="#BE123C"/>
+      <rect x="628" y="586" width="40" height="30" rx="8" fill="#15803D"/>
+    </g>
+    <text x="340" y="650" font-size="11.5" fill="#94A3B8">Đổi màu là toàn bộ nút, banner, nav đổi theo ngay.</text>
+    <rect x="860" y="240" width="520" height="240" rx="16" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#sh)"/>
+    <text x="880" y="278" font-size="16.5" font-weight="700" fill="#0F172A">Bảng thông báo</text>
+    <text x="880" y="308" font-size="13" font-weight="700" fill="#0F172A">Hiện thanh thông báo</text>
+    <text x="880" y="328" font-size="12" fill="#64748B">Thanh vàng chạy trên đầu mọi trang</text>
+    <rect x="1300" y="296" width="46" height="24" rx="999" fill="#0F766E"/><circle cx="1334" cy="308" r="9" fill="#FFFFFF"/>
+    <text x="880" y="364" font-size="12.5" font-weight="600" fill="#475569">Nội dung thông báo</text>
+    <rect x="880" y="372" width="480" height="88" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+    <text x="896" y="396" font-size="12.5" fill="#475569">Tuần 12: nộp bài phân tích Chí Phèo trước hạn 48 giờ</text>
+    <text x="896" y="416" font-size="12.5" fill="#475569">tới. Xem mục Bài tập để biết chi tiết.</text>
+    <rect x="860" y="500" width="520" height="120" rx="16" fill="#FFFFFF" stroke="#E2E8F0" filter="url(#sh)"/>
+    <text x="880" y="538" font-size="16.5" font-weight="700" fill="#0F172A">Tính năng</text>
+    <text x="880" y="568" font-size="13" font-weight="700" fill="#0F172A">Thư viện tác phẩm</text>
+    <text x="880" y="588" font-size="12" fill="#64748B">Cho phép học sinh xem mục Thư viện tác phẩm</text>
+    <rect x="1300" y="556" width="46" height="24" rx="999" fill="#0F766E"/><circle cx="1334" cy="568" r="9" fill="#FFFFFF"/>
+    <rect x="860" y="640" width="520" height="160" rx="16" fill="#FEF2F2" stroke="#FECACA"/>
+    <text x="880" y="678" font-size="16.5" font-weight="700" fill="#DC2626">Vùng nguy hiểm</text>
+    <text x="880" y="706" font-size="12.5" fill="#7F1D1D">Xóa toàn bộ thay đổi và đưa dữ liệu demo về trạng thái ban đầu.</text>
+    <rect x="880" y="724" width="220" height="40" rx="12" fill="#FEE2E2"/><text x="990" y="749" font-size="13" font-weight="700" fill="#DC2626" text-anchor="middle">Khôi phục dữ liệu mẫu</text>
+  </g>
+</svg>

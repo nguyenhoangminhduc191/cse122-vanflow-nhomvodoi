@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024" role="img" aria-labelledby="title desc">
+  <title id="title">Mockup trang chủ VănFlow</title>
+  <desc id="desc">Giao diện website hỗ trợ học môn Ngữ văn với thanh điều hướng, phần giới thiệu, nút bắt đầu và các chủ đề học tập.</desc>
+  <defs>
+    <linearGradient id="header" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F766E"/>
+      <stop offset="1" stop-color="#115E59"/>
+    </linearGradient>
+    <linearGradient id="heroBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#ECFDF5"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="1024" fill="#F8FAFC"/>
+
+  <rect width="1440" height="100" fill="url(#header)"/>
+  <text x="60" y="62" fill="#FFFFFF" font-family="Noto Sans, Arial, sans-serif" font-size="34" font-weight="700">VănFlow</text>
+
+  <g font-family="Noto Sans, Arial, sans-serif" font-size="22" fill="#FFFFFF">
+    <rect x="570" y="22" width="142" height="56" rx="14" fill="#0B5F57"/>
+    <text x="641" y="58" text-anchor="middle" font-weight="700">Trang chủ</text>
+    <text x="800" y="58" text-anchor="middle">Tác phẩm</text>
+    <text x="960" y="58" text-anchor="middle">Bài tập</text>
+    <text x="1120" y="58" text-anchor="middle">Hướng dẫn</text>
+  </g>
+  <rect x="1240" y="22" width="140" height="56" rx="14" fill="#FFFFFF"/>
+  <text x="1310" y="58" text-anchor="middle" fill="#0F766E" font-family="Noto Sans, Arial, sans-serif" font-size="22" font-weight="700">Đăng nhập</text>
+
+  <rect y="100" width="1440" height="520" fill="url(#heroBg)"/>
+  <circle cx="1275" cy="130" r="120" fill="#CCFBF1" opacity="0.55"/>
+  <circle cx="790" cy="510" r="150" fill="#DBEAFE" opacity="0.45"/>
+
+  <g font-family="Noto Sans, Arial, sans-serif">
+    <rect x="90" y="180" width="170" height="38" rx="19" fill="#CCFBF1"/>
+    <text x="175" y="206" text-anchor="middle" fill="#0F766E" font-size="17" font-weight="700">HỌC VĂN HIỆU QUẢ</text>
+
+    <text x="90" y="300" fill="#0F172A" font-size="58" font-weight="800">
+      <tspan x="90" dy="0">Học Văn theo cách</tspan>
+      <tspan x="90" dy="72">của bạn</tspan>
+    </text>
+
+    <text x="90" y="432" fill="#475569" font-size="23">
+      <tspan x="90" dy="0">Đọc hiểu tác phẩm, lập dàn ý, viết bài và luyện tập</tspan>
+      <tspan x="90" dy="36">trên một nền tảng đơn giản, trực quan.</tspan>
+    </text>
+
+    <rect x="90" y="505" width="180" height="58" rx="16" fill="#0F766E"/>
+    <text x="180" y="542" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="700">Bắt đầu học</text>
+
+    <rect x="288" y="505" width="184" height="58" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <text x="380" y="542" text-anchor="middle" fill="#0F766E" font-size="21" font-weight="700">Xem tác phẩm</text>
+  </g>
+
+  <g filter="url(#shadow)">
+    <rect x="825" y="180" width="525" height="360" rx="30" fill="#FFFFFF"/>
+    <circle cx="1087" cy="340" r="112" fill="#ECFDF5"/>
+    <circle cx="1280" cy="240" r="46" fill="#DBEAFE"/>
+
+    <path d="M955 278 L1085 318 L1085 442 L955 402 Z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="3"/>
+    <path d="M1085 318 L1215 278 L1215 402 L1085 442 Z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="3"/>
+    <path d="M1085 318 L1085 442" stroke="#94A3B8" stroke-width="3"/>
+    <path d="M982 310 L1065 335 M982 337 L1065 362 M982 364 L1035 380" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1105 335 L1188 310 M1105 362 L1188 337 M1105 380 L1145 366" stroke="#CBD5E1" stroke-width="7" stroke-linecap="round"/>
+
+    <g filter="url(#softShadow)">
+      <rect x="900" y="205" width="118" height="58" rx="16" fill="#0F766E"/>
+      <text x="959" y="242" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700">Dàn ý</text>
+      <rect x="1160" y="438" width="138" height="58" rx="16" fill="#2563EB"/>
+      <text x="1229" y="475" text-anchor="middle" fill="#FFFFFF" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700">Viết bài</text>
+    </g>
+  </g>
+
+  <text x="90" y="700" fill="#0F172A" font-family="Noto Sans, Arial, sans-serif" font-size="34" font-weight="800">Khám phá theo chủ đề</text>
+  <text x="90" y="737" fill="#64748B" font-family="Noto Sans, Arial, sans-serif" font-size="20">Bắt đầu từ kỹ năng bạn muốn rèn luyện hôm nay.</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="90" y="780" width="400" height="160" rx="24" fill="#FFFFFF"/>
+    <rect x="90" y="780" width="400" height="160" rx="24" fill="none" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="150" cy="835" r="34" fill="#CCFBF1"/>
+    <path d="M134 824 Q150 815 166 824 L166 849 Q150 840 134 849 Z" fill="none" stroke="#0F766E" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M150 824 L150 844" stroke="#0F766E" stroke-width="3"/>
+    <text x="205" y="832" fill="#0F172A" font-family="Noto Sans, Arial, sans-serif" font-size="25" font-weight="700">Đọc hiểu</text>
+    <text x="205" y="865" fill="#64748B" font-family="Noto Sans, Arial, sans-serif" font-size="18">Tác phẩm, nhân vật và sự kiện</text>
+    <text x="120" y="912" fill="#0F766E" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700">Khám phá ngay →</text>
+
+    <rect x="520" y="780" width="400" height="160" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="580" cy="835" r="34" fill="#DBEAFE"/>
+    <path d="M566 843 L588 817 L594 825 L578 850 Z" fill="none" stroke="#2563EB" stroke-width="3" stroke-linejoin="round"/>
+    <text x="635" y="832" fill="#0F172A" font-family="Noto Sans, Arial, sans-serif" font-size="25" font-weight="700">Viết bài</text>
+    <text x="635" y="865" fill="#64748B" font-family="Noto Sans, Arial, sans-serif" font-size="18">Dàn ý và bài viết có cấu trúc</text>
+    <text x="550" y="912" fill="#2563EB" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700">Bắt đầu viết →</text>
+
+    <rect x="950" y="780" width="400" height="160" rx="24" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <circle cx="1010" cy="835" r="34" fill="#FEF3C7"/>
+    <rect x="993" y="819" width="34" height="30" rx="6" fill="none" stroke="#B45309" stroke-width="3"/>
+    <path d="M1000 830 L1008 838 L1020 825" fill="none" stroke="#B45309" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1065" y="832" fill="#0F172A" font-family="Noto Sans, Arial, sans-serif" font-size="25" font-weight="700">Luyện tập</text>
+    <text x="1065" y="865" fill="#64748B" font-family="Noto Sans, Arial, sans-serif" font-size="18">Bài kiểm tra theo chủ đề</text>
+    <text x="980" y="912" fill="#B45309" font-family="Noto Sans, Arial, sans-serif" font-size="18" font-weight="700">Làm bài ngay →</text>
+  </g>
+
+  <rect y="980" width="1440" height="44" fill="#0F172A"/>
+  <text x="90" y="1008" fill="#E2E8F0" font-family="Noto Sans, Arial, sans-serif" font-size="17">VănFlow — Hỗ trợ học tập môn Ngữ văn</text>
+  <text x="1350" y="1008" text-anchor="end" fill="#94A3B8" font-family="Noto Sans, Arial, sans-serif" font-size="16">© 2026</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1560" viewBox="0 0 1440 1560" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <rect width="1440" height="1560" fill="#FFFFFF"/>
+  <text x="40" y="32" font-size="16" font-weight="700" fill="#374151">Wireframe — Giáo viên &amp; Quản trị (Sửa bảng điểm · Giao bài tập · Cấu hình web)</text>
+  <text x="40" y="52" font-size="12" fill="#6B7280">Khung 1: bảng điểm dạng bảng nhập liệu · Khung 2: form giao bài + danh sách · Khung 3: cấu hình hai cột.</text>
+
+  <g transform="translate(0,70)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 1 · teacher-gradebook</text>
+    <rect x="40" y="32" width="1360" height="440" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="66" fill="#D1D5DB"/><text x="60" y="70">Topbar + badge vai trò giáo viên</text>
+    <rect x="60" y="118" width="200" height="200" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="142">Sidebar 5 mục</text><text x="70" y="162" font-size="10">Chấm bài kèm badge số bài chờ</text>
+    <rect x="300" y="118" width="200" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="312" y="141">Select lớp</text>
+    <rect x="516" y="118" width="320" height="36" fill="#E5E7EB" stroke="#9CA3AF"/><text x="528" y="141">Select bài tập của lớp đó</text>
+    <rect x="1240" y="118" width="140" height="36" fill="#9CA3AF"/><text x="1252" y="141" fill="#FFFFFF">Lưu bảng điểm</text>
+    <rect x="300" y="170" width="1080" height="260" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <rect x="300" y="170" width="1080" height="36" fill="#E5E7EB"/><text x="312" y="193">Header: Học sinh · Trạng thái · Điểm (0–10) · Nhận xét</text>
+    <g stroke="#9CA3AF"><line x1="300" y1="246" x2="1380" y2="246"/><line x1="300" y1="286" x2="1380" y2="286"/><line x1="300" y1="326" x2="1380" y2="326"/><line x1="300" y1="366" x2="1380" y2="366"/></g>
+    <text x="312" y="230">Hàng: avatar + tên · chip trạng thái</text>
+    <rect x="880" y="212" width="70" height="30" fill="#E5E7EB" stroke="#9CA3AF"/><text x="890" y="231" font-size="10">ô điểm</text>
+    <rect x="1060" y="212" width="300" height="30" fill="#E5E7EB" stroke="#9CA3AF"/><text x="1070" y="231" font-size="10">ô nhận xét</text>
+    <text x="312" y="270">Hàng 2</text><text x="312" y="310">Hàng 3</text><text x="312" y="350">Hàng 4</text><text x="312" y="390">Hàng chưa nộp: ô điểm để trống</text>
+    <text x="300" y="452" font-size="10">Validate 0–10 khi lưu · báo lỗi tại ô · học sinh thấy điểm ngay sau lưu.</text>
+  </g>
+
+  <g transform="translate(0,560)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 2 · teacher-assign</text>
+    <rect x="40" y="32" width="1360" height="440" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="66" fill="#D1D5DB"/><text x="60" y="70">Topbar</text>
+    <rect x="60" y="118" width="200" height="200" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="142">Sidebar 5 mục</text>
+    <rect x="300" y="118" width="520" height="312" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="316" y="144">Form giao bài</text>
+    <rect x="316" y="158" width="488" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="179" font-size="10">Tên bài tập</text>
+    <rect x="316" y="200" width="236" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="221" font-size="10">Select lớp</text>
+    <rect x="568" y="200" width="236" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="580" y="221" font-size="10">Select loại: viết/dàn ý/trắc nghiệm</text>
+    <rect x="316" y="242" width="488" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="263" font-size="10">Hạn nộp (datetime-local)</text>
+    <rect x="316" y="284" width="488" height="60" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="305" font-size="10">Mô tả / yêu cầu đề bài</text>
+    <rect x="316" y="356" width="160" height="36" fill="#9CA3AF"/><text x="328" y="379" fill="#FFFFFF">Giao bài</text>
+    <rect x="840" y="118" width="540" height="312" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="856" y="144">Bài đã giao (của giáo viên này)</text>
+    <g fill="#E5E7EB" stroke="#9CA3AF"><rect x="856" y="158" width="508" height="60"/><rect x="856" y="226" width="508" height="60"/><rect x="856" y="294" width="508" height="60"/></g>
+    <text x="868" y="182" font-size="10">Tên bài · lớp · hạn · số bài đã nộp</text><rect x="1290" y="172" width="60" height="28" fill="#9CA3AF"/><text x="1300" y="190" fill="#FFFFFF" font-size="10">Xoá</text>
+    <text x="868" y="250" font-size="10">Hàng 2</text><text x="868" y="318" font-size="10">Hàng 3</text>
+    <text x="856" y="380" font-size="10">Xoá có toast hoàn tác trong 6 giây.</text>
+  </g>
+
+  <g transform="translate(0,1050)">
+    <text x="40" y="20" font-size="13" font-weight="700" fill="#374151">Khung 3 · admin-settings</text>
+    <rect x="40" y="32" width="1360" height="440" fill="#F9FAFB" stroke="#9CA3AF"/>
+    <rect x="40" y="32" width="1360" height="66" fill="#D1D5DB"/><text x="60" y="70">Topbar + badge quản trị viên</text>
+    <rect x="60" y="118" width="200" height="140" fill="#E5E7EB" stroke="#9CA3AF"/><text x="70" y="142">Sidebar 3 mục</text>
+    <rect x="300" y="118" width="520" height="312" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="316" y="144">Nhận diện trang web</text>
+    <rect x="316" y="158" width="488" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="179" font-size="10">Tên website (áp dụng ngay)</text>
+    <rect x="316" y="200" width="488" height="34" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="221" font-size="10">Tiêu đề lớn trang đăng nhập</text>
+    <rect x="316" y="242" width="488" height="60" fill="#E5E7EB" stroke="#9CA3AF"/><text x="328" y="263" font-size="10">Khẩu hiệu</text>
+    <g fill="#D1D5DB"><rect x="316" y="314" width="40" height="28"/><rect x="364" y="314" width="40" height="28"/><rect x="412" y="314" width="40" height="28"/><rect x="460" y="314" width="40" height="28"/><rect x="508" y="314" width="40" height="28"/><rect x="556" y="314" width="40" height="28"/><rect x="604" y="314" width="40" height="28"/></g>
+    <text x="316" y="366" font-size="10">7 swatch màu chủ đạo · đổi là toàn web đổi theo</text>
+    <rect x="840" y="118" width="540" height="140" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="856" y="144">Bảng thông báo</text>
+    <rect x="1300" y="132" width="46" height="22" fill="#9CA3AF"/><text x="856" y="170" font-size="10">Công tắc bật/tắt thanh thông báo</text>
+    <rect x="856" y="182" width="508" height="60" fill="#E5E7EB" stroke="#9CA3AF"/><text x="868" y="203" font-size="10">Nội dung thông báo</text>
+    <rect x="840" y="274" width="540" height="70" fill="#FFFFFF" stroke="#9CA3AF"/>
+    <text x="856" y="300">Tính năng: công tắc thư viện tác phẩm</text><rect x="1300" y="288" width="46" height="22" fill="#9CA3AF"/>
+    <rect x="840" y="360" width="540" height="70" fill="#E5E7EB" stroke="#9CA3AF" stroke-dasharray="4 3"/>
+    <text x="856" y="386">Vùng nguy hiểm: khôi phục dữ liệu mẫu (có xác nhận)</text>
+  </g>
+</svg>

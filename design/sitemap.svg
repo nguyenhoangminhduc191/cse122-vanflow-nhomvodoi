@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="Be Vietnam Pro, Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="gRoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F766E"/><stop offset="1" stop-color="#0B5F57"/></linearGradient>
+  </defs>
+  <rect width="1200" height="780" fill="#F4F7F6"/>
+  <text x="48" y="52" font-size="24" font-weight="800" fill="#0F172A">Sitemap — VănFlow</text>
+  <text x="48" y="76" font-size="13" fill="#475569">Một cửa đăng nhập, ba nhánh vai trò · mọi màn đều nằm sau đăng nhập trừ trang đăng nhập</text>
+
+  <rect x="480" y="104" width="240" height="48" rx="14" fill="url(#gRoot)"/>
+  <text x="600" y="134" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Đăng nhập / chọn vai trò</text>
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none">
+    <path d="M600 152v28M200 180h800M200 180v24M600 180v24M1000 180v24"/>
+  </g>
+  <rect x="90" y="204" width="220" height="44" rx="12" fill="#0F766E"/>
+  <text x="200" y="231" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Học sinh</text>
+  <rect x="490" y="204" width="220" height="44" rx="12" fill="#2563EB"/>
+  <text x="600" y="231" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Giáo viên</text>
+  <rect x="890" y="204" width="220" height="44" rx="12" fill="#7C3AED"/>
+  <text x="1000" y="231" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Quản trị viên</text>
+
+  <g stroke="#94A3B8" stroke-width="1.5" fill="none">
+    <path d="M200 248v28M120 276h160M120 276v20M200 276v20M280 276v20M200 276v140"/>
+    <path d="M600 248v28M520 276h160M520 276v20M600 276v20M680 276v20M600 276v200"/>
+    <path d="M1000 248v28M920 276h160M920 276v20M1000 276v20M1080 276v20"/>
+  </g>
+  <g font-size="12.5" font-weight="600">
+    <rect x="60" y="296" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#0F766E"/><text x="120" y="319" fill="#0B5F57" text-anchor="middle">Tổng quan</text>
+    <rect x="140" y="346" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#0F766E"/><text x="200" y="369" fill="#0B5F57" text-anchor="middle">Bài tập cần làm</text>
+    <rect x="220" y="396" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#0F766E"/><text x="280" y="419" fill="#0B5F57" text-anchor="middle">Bảng điểm</text>
+    <rect x="140" y="446" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#0F766E"/><text x="200" y="469" fill="#0B5F57" text-anchor="middle">Thư viện tác phẩm</text>
+    <rect x="460" y="296" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB"/><text x="520" y="319" fill="#1D4ED8" text-anchor="middle">Tổng quan</text>
+    <rect x="540" y="346" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB"/><text x="600" y="369" fill="#1D4ED8" text-anchor="middle">Lớp học</text>
+    <rect x="620" y="396" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB"/><text x="680" y="419" fill="#1D4ED8" text-anchor="middle">Sửa bảng điểm</text>
+    <rect x="540" y="446" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB"/><text x="600" y="469" fill="#1D4ED8" text-anchor="middle">Giao bài tập</text>
+    <rect x="540" y="496" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#2563EB"/><text x="600" y="519" fill="#1D4ED8" text-anchor="middle">Chấm bài</text>
+    <rect x="860" y="296" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#7C3AED"/><text x="920" y="319" fill="#6D28D9" text-anchor="middle">Tổng quan hệ thống</text>
+    <rect x="940" y="346" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#7C3AED"/><text x="1000" y="369" fill="#6D28D9" text-anchor="middle">Người dùng</text>
+    <rect x="1020" y="396" width="120" height="36" rx="10" fill="#FFFFFF" stroke="#7C3AED"/><text x="1080" y="419" fill="#6D28D9" text-anchor="middle">Cấu hình web</text>
+  </g>
+  <g stroke="#94A3B8" stroke-width="1.2" fill="none" stroke-dasharray="4 3">
+    <path d="M200 332v14M200 382v14M280 432v14M600 332v14M600 382v14M680 432v14M600 482v14M1000 332v14M1000 382v14"/>
+  </g>
+
+  <rect x="48" y="560" width="1104" height="120" rx="16" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="72" y="592" font-size="15" font-weight="700" fill="#0F172A">Thành phần ngang qua mọi nhánh</text>
+  <g font-size="12.5" fill="#475569">
+    <text x="72" y="618">· Thanh thông báo toàn cục (quản trị bật/tắt và sửa nội dung)</text>
+    <text x="72" y="640">· Topbar cố định: tên web · badge vai trò · thẻ người dùng · đăng xuất</text>
+    <text x="620" y="618">· Modal làm bài / chấm bài · ngăn chi tiết học sinh</text>
+    <text x="620" y="640">· Toast hoàn tác sau thao tác xoá · hộp xác nhận vùng nguy hiểm</text>
+  </g>
+  <text x="48" y="716" font-size="11.5" fill="#94A3B8">Khớp với điều hướng trong demo tương tác (demo/index.html) và docs/screen-list.md · nhánh Guest của screen-list sẽ mở ở mốc sau.</text>
+</svg>
